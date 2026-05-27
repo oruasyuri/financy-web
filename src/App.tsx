@@ -1,3 +1,3 @@
 export function App() {
-    return <h1>Financy Web</h1>
+  return <h1>Financy Web</h1>
 }
